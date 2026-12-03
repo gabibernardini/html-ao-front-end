@@ -19,7 +19,6 @@ O objetivo é apresentar a evolução do front-end, suas principais tecnologias,
 ## 📌 Conteúdos abordados
 
 - Conceitos de Front-end;
-- 
 - As três camadas da Web;
 - 
 - Evolução do JavaScript;
