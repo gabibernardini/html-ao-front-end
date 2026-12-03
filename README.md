@@ -20,23 +20,16 @@ O objetivo é apresentar a evolução do front-end, suas principais tecnologias,
 
 - Conceitos de Front-end;
 - As três camadas da Web;
-- 
 - Evolução do JavaScript;
-- 
 - Bibliotecas e frameworks;
-- 
 - Estilização com CSS;
-- 
 - Ferramentas utilizadas no desenvolvimento;
-- 
 - Qualidade, acessibilidade e tecnologias emergentes.
 
 ## 🚀 Tecnologias estudadas
 
 - **HTML:** estruturação de páginas web.
-- 
 - **CSS:** estilização e organização visual.
-- 
 - **JavaScript:** interatividade e funcionalidades.
 
 ## 🎯 Objetivo
